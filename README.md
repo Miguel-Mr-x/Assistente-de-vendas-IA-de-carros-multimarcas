@@ -301,4 +301,4 @@ https://iks.com.br/portal-iks/area-do-mecanico/4-perguntas-que-devem-ser-feitas-
 
 ### Observação:
 
-Este modelo poderá ser mais completo, se o prompt for capaz de responder perguntas relacionadas à venda de usados de pessoas física para pessoas físicas, pois a relação de um para o outro costuma ser mais informal. Portanto a venda abre margem para complicações na interação de vendedor e comprador.
+"Este modelo poderá ser mais completo, se o prompt for capaz de responder perguntas relacionadas à venda de usados, pois seu hitórico, depende da utilização do(s) seu(s) antigo(s) dono(s). Portanto, essas questões põem em risco à saude do negócio"
